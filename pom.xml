@@ -16,7 +16,7 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 		<drivers.dir>${project.basedir}/drivers</drivers.dir>
         <jetty.version>11.0.26</jetty.version>
-        <flowingcode.commons.demo.version>5.1.0</flowingcode.commons.demo.version>
+        <flowingcode.commons.demo.version>5.5.0</flowingcode.commons.demo.version>
         <lombok.version>1.18.46</lombok.version>
     </properties>
 	
