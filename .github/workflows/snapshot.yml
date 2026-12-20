@@ -15,3 +15,6 @@ jobs:
     uses: FlowingCode/GithubActions/.github/workflows/maven-snapshot.yml@main
     with:
       java-version: '17'
+      # Same as the Jenkins job: the directory assembly needs files that only the
+      # release build produces, so snapshots skip it.
+      maven-args: '-Pdirectory -Pdemo-jar -Dassembly.skipAssembly=true'
